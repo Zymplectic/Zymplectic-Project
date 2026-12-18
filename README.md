@@ -32,6 +32,7 @@ Zymplectic graphics window and GUI (Windows 10) simulating a constrained pendulu
 - YouTube https://www.youtube.com/c/Zymplectic
 
 ### Release history
+v.0.16.3 (2026.12.18) - added integrator, graphics optimizations, GPU start, 3D font fix, script fixes<br/>
 v.0.16.2 (2026.11.22) - added integrators, UI speedup, fixes for @ and scripts, script replacements, QOL<br/>
 v.0.16.1 (2026.10.25) - added integrators, UI fix, .zym crash fix, script fixes, new example script<br/>
 v.0.16.0 (2026.10.13) - alternating-adjoint RKN, added integrators, benchmark loader, colormap.dat<br/>
